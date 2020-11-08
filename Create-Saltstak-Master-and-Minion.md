@@ -3,7 +3,7 @@
 vi ~/.bash_profile 
  
 ```
-#Add these lines to the file to configure locale. 
+## Add these lines to the file to configure locale. 
 
 export LANG=en_US.UTF-8
 export LANGUAGE=en_US.UTF-8
@@ -11,7 +11,7 @@ export LC_COLLATE=C
 export LC_CTYPE=en_US.UTF-8
 ```
 
-Save the file and exit then run: 
+## Save the file and exit then run: 
 ```
 source ~/.bash_profile
 ```
@@ -53,7 +53,7 @@ interface: 192.168.50.10
 # firewall-cmd --get-active-zones
 ```
 
-## You will find out that the eth0 interface belongs to the “public” zone. Therefore, you need to allow traffic through the two ports in the “public” zone:
+### You will find out that the eth0 interface belongs to the “public” zone. Therefore, you need to allow traffic through the two ports in the “public” zone:
 
 ```
 # firewall-cmd --permanent --zone=public --add-port=4505-4506/tcp
