@@ -28,6 +28,6 @@
 - [Kubernetes](https://kubernetes.io/)(v1.19.1)
 
 ### Steps
-1. First set up a [CentOS Box](https://github.com/miirochristopher/saltstack-vagrant)
-1. Build A [CentOS-7](https://github.com/miirochristopher/saltkube/wiki/Build-A-CentOS-7-Box) Box.
+1. Build a [CentOS-7](https://github.com/miirochristopher/saltkube/wiki/Build-A-CentOS-7-Box) box.
+1. Stepup a [Saltstak](https://github.com/miirochristopher/saltkube/wiki/Create-Saltstak-Master-and-Minion) cluster. 
 
