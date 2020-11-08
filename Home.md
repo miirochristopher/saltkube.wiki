@@ -8,7 +8,7 @@ First set up a [saltstack cluster using vagrant](https://github.com/miirochristo
 
 ## Features
 
--[x] Custom Vagrant/Virtualbox VM(s) built with Packer.
+- [x]  Custom Vagrant/Virtualbox VM(s) built with Packer.
 -[x] Cloud-provider **agnostic** (Allows for building/extension of VMs && environments). 
 -[x] Support **high-available** clusters
 -[x] Use **`Saltstack`** to deploy a **Kubernets Cluster**. 
