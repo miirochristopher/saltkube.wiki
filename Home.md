@@ -4,8 +4,6 @@
 
 **saltkube** provides an easy way to deploy a H/A **Kubernetes Cluster** using Salt.
 
-First set up a [saltstack cluster using vagrant](https://github.com/miirochristopher/saltstack-vagrant)
-
 ## Features
 
 - [x]  Custom Vagrant/Virtualbox VM(s) built with Packer.
@@ -25,7 +23,10 @@ First set up a [saltstack cluster using vagrant](https://github.com/miirochristo
 - [Vagrant](https://www.vagrantup.com) (2.2.10)
 - [Packer](https://www.packer.io) (v1.6.5)
 - [Docker](https://www.docker.com/)(v19.03.13)
+- [SaltStack](https://github.com/saltstack)(v2020.02.04)
 - [VirtualBox](https://www.virtualbox.org) (6.1.10)
 - [Kubernetes](https://kubernetes.io/)(v1.19.1)
 
+## Steps
+First set up a [CentOS Box](https://github.com/miirochristopher/saltstack-vagrant)
 
