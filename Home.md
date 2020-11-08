@@ -29,5 +29,5 @@
 
 ### Steps
 1. First set up a [CentOS Box](https://github.com/miirochristopher/saltstack-vagrant)
-1. Build A CentOS 7 Box 
+1. Build A [CentOS-7](https://github.com/miirochristopher/saltkube/wiki/Build-A-CentOS-7-Box) Box.
 
