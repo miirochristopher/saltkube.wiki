@@ -1,6 +1,6 @@
 # Welcome to the saltkube wiki!
 
-<img src="https://i.imgur.com/SJAtDZk.png" width="460" height="125" >
+<img src="/images/saltkube.png" width="500" height="400" alt="logo"/>
 
 **saltkube** provides an easy way to deploy a H/A **Kubernetes Cluster** using Salt.
 
