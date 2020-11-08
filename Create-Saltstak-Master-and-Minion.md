@@ -10,9 +10,11 @@ export LANGUAGE=en_US.UTF-8
 export LC_COLLATE=C
 export LC_CTYPE=en_US.UTF-8
 ```
-Save file and exit then run: 
+
+Save the file and exit then run: 
 ```
 source ~/.bash_profile
+```
 
 ## Update packages and install Vim text editor
 ```
