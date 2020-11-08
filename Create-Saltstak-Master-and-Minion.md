@@ -1,4 +1,4 @@
-## Setup Locale
+## Set Locale
 
 vi ~/.bash_profile 
  
