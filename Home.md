@@ -6,8 +6,8 @@
 
 ### Features
 
-- [x]  Custom Vagrant/Virtualbox VM(s) built with Packer.
-- [x]  Cloud-provider **agnostic** (Allows for building/extension of VMs && environments). 
+- [x]  Custom **Vagrant** / **Virtualbox** VM(s) built with Packer.
+- [x]  Cloud-provider **agnostic** (Allows for building VMs with different drivers for different environments). 
 - [x]  Support **high-available** clusters
 - [x]  Use **`Saltstack`** to deploy a **Kubernets Cluster**. 
 - [x]  Made for Unix systems. 
