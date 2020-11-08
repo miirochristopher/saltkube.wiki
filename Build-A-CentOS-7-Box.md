@@ -4,8 +4,6 @@ This provides the configuration to build a [Vagrant](https://www.vagrantup.com) 
 
 There is a template provided for the CentOS-7 `x86_64` architecture. 
 
-## Usage Instructions
-
 ### Prerequisites
 
 The build environment required is Mac OSX or GNU Linux.
