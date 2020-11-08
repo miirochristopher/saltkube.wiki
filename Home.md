@@ -14,7 +14,7 @@ First set up a [saltstack cluster using vagrant](https://github.com/miirochristo
 - [x]  Use **`Saltstack`** to deploy a **Kubernets Cluster**. 
 - [x]  Made for Unix systems. 
 - [x]  **Layer 3** networking by default (**`Calico`**)
-- [x]  **`CoreDNS`** as internal DNS resolver
+- [x]  **CoreDNS** as internal DNS resolver
 - [x]  Highly **Composable** (CNI, CRI, Add-ons)
 - [x]  Integrated **add-ons** (Helm, CoreDNS, MetalLB, Dashboard, Nginx-Ingress, ...)
 - [x]  **RBAC** & **TLS** by default
